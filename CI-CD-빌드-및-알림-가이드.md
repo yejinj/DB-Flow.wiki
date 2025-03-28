@@ -68,3 +68,7 @@ GitHub에서 코드 변경 시 Jenkins 파이프라인이 자동으로 실행되
   빌드 #74 실패
   - 콘솔 로그: http://{Jenkins서버주소}/job/docker-jenkins%20Pipeline/74/console
   ```
+
+---
+
+다음 가이드: [데이터베이스 테스트 가이드](데이터베이스-테스트-가이드)
