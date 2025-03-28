@@ -1,10 +1,10 @@
 이 문서는 제공된 GitHub 저장소를 이용하여, 개발자의 코드 변경 시 자동으로 도커 이미지를 빌드하고 테스트를 수행한 뒤 결과를 Slack으로 알림 받는 방법을 안내합니다.
 <br><br>
 ### 준비사항
-- Jenkins 서버 설치 및 환경설정 완료
-- Docker, Docker Compose 설치 완료
-- Slack Webhook URL 생성 완료
-- GitHub 접근 권한 및 Jenkins Credential 설정 완료
+- Jenkins 서버 설치 및 환경설정
+- Docker 설치
+- Slack Webhook URL 생성
+- GitHub 접근 권한 및 Jenkins 자격증명 설정
 <br><br>
 ### 1단계. 저장소 클론
 제공된 저장소를 로컬 혹은 Jenkins 서버로 복제합니다.
@@ -24,7 +24,7 @@ Jenkins에서 파이프라인을 만들어 GitHub 의존성을 추가합니다.
    - Pipeline script from SCM
    - SCM : Git
    - Repository URL: 해당 Git 레포 추가
-   - GitHub Credential 선택
+   - GitHub 자격증명 선택
    - 빌드 트리거할 브랜치 결정
    - 스크립트 경로 지정
 
