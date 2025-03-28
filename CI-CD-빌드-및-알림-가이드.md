@@ -57,14 +57,14 @@ GitHub에서 코드 변경 시 Jenkins 파이프라인이 자동으로 실행되
 
 ### 알림 메시지 예시
 
-- 빌드 성공 시:
+- 빌드 성공
   ```
-  빌드 #73 성공!
+  빌드 #73 성공
   - 리포트 경로: http://{Jenkins서버주소}/job/docker-jenkins%20Pipeline/73/artifact/results/perf_report.html
   ```
 
-- 빌드 실패 시:
+- 빌드 실패
   ```
-  빌드 #74 실패!
+  빌드 #74 실패
   - 콘솔 로그: http://{Jenkins서버주소}/job/docker-jenkins%20Pipeline/74/console
   ```
