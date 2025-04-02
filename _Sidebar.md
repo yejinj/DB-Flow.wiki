@@ -7,7 +7,6 @@
   - 데이터베이스 테스트
     - [연결 테스트](연결-테스트-가이드)
     - [트랜잭션 롤백 테스트](트랜잭션-테스트-가이드)
-    - [Write Concern 테스트](writeConcern-테스트-가이드)
     - [Read Preference 테스트](readPreference-테스트-가이드)
     - [TTL 인덱스 테스트](ttlIndex-테스트-가이드)
     - [쿼리 플랜 분석 테스트](explainIndex-테스트-가이드)
