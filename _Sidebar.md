@@ -9,7 +9,7 @@
     - [트랜잭션 롤백 테스트](트랜잭션-테스트-가이드)
     - [Read Preference 테스트](readPreference-테스트-가이드)
     - [TTL 인덱스 테스트](ttlIndex-테스트-가이드)
-    - [쿼리 플랜 분석 테스트](explainIndex-테스트-가이드)
+    - [인덱스 성능 테스트](explainIndex-테스트-가이드)
     - [Replica Set Failover 테스트](failover-테스트-가이드)
   - 성능 테스트
     - [성능 테스트](성능-테스트-가이드)
